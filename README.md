@@ -18,3 +18,5 @@ xcodebuild -project *.xcodeproj -scheme $(basename *.xcodeproj .xcodeproj) \
 Then install `build/Build/Products/Debug-iphonesimulator/*.app` with `xcrun simctl install booted …`.
 Debug builds accept `-KolamStartURL "<url>"` on `simctl launch` to open another route.
 Installing on other people's iPhones needs TestFlight or the App Store (Apple Developer Program).
+
+The bundle id stays `com.gopinath.ZoorassicPark` (the app was called Zoorassic Park before), so this build replaces the older ZoorassicPark-iOS shell on a device instead of installing a second app.
